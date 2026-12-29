@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shade Kruger - Operations, Customer Support &amp; Systems Design</title>
+<meta name="description" content="Shade Kruger - operations, customer support and systems/UI/UX design. Small food startup experience, solar field service, and selected projects designed by me. Open to remote and Johannesburg roles." />
+<meta property="og:title" content="Shade Kruger - Operations, Support &amp; Systems Design" />
+<meta property="og:description" content="Operations and customer-focused problem-solver with a designer's eye. Selected projects: KANVAS, WireSim, SCRI, JobHunter, games and business websites." />
+<style>
+  :root{
+    --ink:#14213d; --teal:#146c74; --paper:#f7f3ea; --white:#fffdf8;
+    --muted:#58606e; --line:#dfd8ca; --gold:#c98a2e; --soft:#e9f1f2;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--teal)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header.top{position:sticky;top:0;z-index:10;background:rgba(247,243,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+  .brand{font-weight:800;letter-spacing:.02em}
+  nav a{margin-left:18px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+  nav a:hover{color:var(--teal)}
+  @media(max-width:760px){nav{display:none}}
+  .hero{padding:72px 0 44px}
+  .eyebrow{color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+  h1{font-size:clamp(40px,7vw,70px);line-height:1.03;margin:12px 0 18px;letter-spacing:-.02em}
+  .lede{font-size:clamp(18px,2.2vw,22px);max-width:780px;color:#26324a;margin:0 0 26px}
+  .lede strong{background:linear-gradient(transparent 62%, #f3d9a4 62%)}
+  .buttons{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--ink)}
+  .btn.primary{background:var(--ink);color:var(--white)}
+  .btn.primary:hover{background:var(--teal);border-color:var(--teal)}
+  .btn:hover{background:var(--white)}
+  section{padding:36px 0}
+  h2{font-size:clamp(24px,3.4vw,36px);line-height:1.12;margin:0 0 8px;letter-spacing:-.01em}
+  .sub{color:var(--muted);margin:0 0 24px;max-width:780px}
+  .grid{display:grid;gap:16px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:18px;line-height:1.25}
+  .card p{margin:0;color:#34405a;font-size:15px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--soft);padding:4px 9px;border-radius:999px;margin-bottom:10px}
+  .tag.warm{color:#7a4d08;background:#f8e8cc}
+  .card a{font-weight:700;text-decoration:none}
+  .card a:hover{text-decoration:underline}
+  .strip{background:var(--ink);color:var(--white);border-radius:20px;padding:28px 26px;margin:10px 0 4px}
+  .strip p{margin:0;font-size:clamp(18px,2.2vw,22px);line-height:1.45}
+  .strip strong{color:#f3c978}
+  .timeline{display:grid;gap:14px}
+  .job{display:grid;grid-template-columns:180px 1fr;gap:18px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  @media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
+  .job .when{font-size:13px;font-weight:700;color:var(--teal)}
+  .job h3{margin:0 0 2px;font-size:18px}
+  .job .where{font-size:14px;color:var(--muted);margin-bottom:8px}
+  .job ul{margin:0;padding-left:18px;color:#34405a;font-size:15px}
+  .job li{margin-bottom:5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .chip{font-size:13px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#26324a}
+  .contact{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:start}
+  @media(max-width:800px){.contact{grid-template-columns:1fr}}
+  .contact a{font-weight:700}
+  footer{padding:28px 0 40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:34px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Shade Kruger</div>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#bring">What I bring</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#toolbox">Toolbox</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" id="about">
+    <div class="eyebrow">Kempton Park, Gauteng · Open to remote &amp; Johannesburg</div>
+    <h1>Operations &amp; customer support.<br/>With a designer's eye.</h1>
+    <p class="lede">I've co-run a small food startup, helped with social media and ads, and worked as a junior technician in solar. I'm good at <strong>organising, talking to people, spotting messy processes and using AI tools</strong> to get real work done. I'm looking for a customer support, appointment setting, operations or AI-tools role where I can learn fast and add value from week one.</p>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:shadek392@gmail.com?subject=Hello%20Shade">Email me</a>
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn" href="../CV/Shade_Kruger_CV.pdf" download>Download CV</a>
+    </div>
+  </section>
+
+  <section class="wrap" id="bring">
+    <div class="eyebrow">What I bring</div>
+    <h2>Practical, honest, and useful from week one.</h2>
+    <p class="sub">I'm early in my career. I won't pretend to be senior - here's what I can actually do today.</p>
+    <div class="grid g2">
+      <div class="card">
+        <span class="tag">Operations &amp; clients</span>
+        <h3>I've kept a small business moving</h3>
+        <p>At Freeze Dried SA I managed day-to-day operations, clients and customer accounts for a small food startup - orders, supplier coordination, production, fulfilment, invoicing and communication.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Process &amp; systems</span>
+        <h3>I see how work flows - and how to simplify it</h3>
+        <p>I map a messy process, find the bottlenecks and design a clearer way: defined steps, one tracker, fewer handoffs. I like turning vague ideas into systems people can actually follow.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Systems &amp; UI/UX design</span>
+        <h3>I design systems, flows and interfaces</h3>
+        <p>I've designed the systems, user flows and UI/UX for a visual management app, an AI companion, a solar simulator, a tracking tool, games and five business websites - directing AI-assisted tools to bring them to life.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Communication</span>
+        <h3>Fluent in English and Afrikaans. Calm under pressure.</h3>
+        <p>Customer-facing work at Freeze Dried SA and in solar field service taught me to listen, explain clearly and follow up. I ask questions early, write things down and don't bluff.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="strip">
+      <p>What I'm looking for: a <strong>customer support, appointment setting / sales development, operations or AI-tools role</strong> - remote or Johannesburg / East Rand - where I can learn from a good team, earn properly and grow into process and business design.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="work">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I've learned so far.</h2>
+    <div class="timeline">
+      <div class="job">
+        <div class="when">2026 - Present</div>
+        <div>
+          <h3>Junior Technician</h3>
+          <div class="where">Solar Charge Solutions · Kempton Park</div>
+          <ul>
+            <li>Assist with solar PV, battery and inverter installations and diagnostics; document field issues and support customers through resolution.</li>
+            <li>Spot recurring field and operational problems and turn them into simple checklists and process fixes.</li>
+            <li>Designed the company's customer website using AI-assisted design tools.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Jun 2024 - Jan 2026</div>
+        <div>
+          <h3>Co-owner / Operations</h3>
+          <div class="where">Freeze Dried SA · small food startup</div>
+          <ul>
+            <li>Managed day-to-day operations, clients and customer accounts for a small startup: orders, supplier coordination, production, fulfilment, invoicing and communication.</li>
+            <li>Built production and fulfilment routines and handled sales, client queries and branding.</li>
+            <li>Managed cash flow, pricing and margins in a lean, owner-run business, keeping operations moving through a challenging market.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">Feb 2022 - Dec 2023</div>
+        <div>
+          <h3>Marketing &amp; Social Media Support (Part-Time)</h3>
+          <div class="where">LaseRadiance</div>
+          <ul>
+            <li>Managed the company's Facebook page and day-to-day social media presence.</li>
+            <li>Supported ad campaigns: checked, adjusted and troubleshot ads under the owner's guidance.</li>
+            <li>Helped with scheduling, client follow-ups and day-to-day admin.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="projects">
+    <div class="eyebrow">Selected projects · Systems, UI/UX &amp; product design</div>
+    <h2>Designing systems, flows and interfaces.</h2>
+    <p class="sub">I designed the systems, user flows and UI/UX; prototypes were built with AI-assisted tools under my direction. I'm not a software engineer - I'm good at turning a messy idea into a clear system and interface.</p>
+    <div class="grid g3">
+      <div class="card">
+        <span class="tag warm">System &amp; UI/UX design</span>
+        <h3>KANVAS</h3>
+        <p>A visual management app. I designed the system, user flows, screens, feature set and UI/UX, and directed the AI-assisted build.</p>
+      </div>
+      <div class="card">
+        <span class="tag warm">System &amp; UX design</span>
+        <h3>WireSim</h3>
+        <p>A solar, battery and load simulator. I designed the system, learning flow, interface and scenarios. <a href="https://wi-sim.vercel.app" target="_blank" rel="noopener">Open live demo ↗</a></p>
+      </div>
+      <div class="card">
+        <span class="tag warm">System &amp; UI/UX design</span>
+        <h3>SCRI</h3>
+        <p>A local AI companion. I designed the system concept, memory, voice and automation flows, and UI/UX.</p>
+      </div>
+      <div class="card">
+        <span class="tag warm">System &amp; UI/UX design</span>
+        <h3>JobHunter</h3>
+        <p>An application-tracking tool. I designed the system, tracking workflow, screens and UI/UX.</p>
+      </div>
+      <div class="card">
+        <span class="tag warm">Game systems &amp; UI/UX</span>
+        <h3>The Unremembered &amp; Demigods &amp; Derails</h3>
+        <p>A god game and a tabletop RPG toolkit. I designed the game systems, rules and UI/UX.</p>
+      </div>
+      <div class="card">
+        <span class="tag warm">Web structure &amp; UI/UX</span>
+        <h3>Five small-business websites</h3>
+        <p>Structure, user flows and UI/UX for Solar Charge Solutions, Bake-My-Day, Birchgate Doggy Parlour, Fix Her Crown and Footprints Lodge.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="toolbox">
+    <div class="eyebrow">Toolbox</div>
+    <h2>What I work with.</h2>
+    <p class="sub">Only what's true today - and I'm adding to it every week.</p>
+    <div class="chips">
+      <span class="chip">Operations &amp; client management</span><span class="chip">Customer service</span>
+      <span class="chip">Order processing</span><span class="chip">Supplier coordination</span>
+      <span class="chip">Invoicing</span><span class="chip">Scheduling &amp; follow-ups</span>
+      <span class="chip">Process mapping</span><span class="chip">Checklists &amp; simple SOPs</span>
+      <span class="chip">Systems design</span><span class="chip">User flows / UX design</span><span class="chip">UI &amp; visual design direction</span>
+      <span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">OpenCode</span>
+      <span class="chip">Prompt design &amp; research</span><span class="chip">Google Workspace</span><span class="chip">Microsoft Excel</span>
+      <span class="chip">Canva</span><span class="chip">Facebook / social media</span>
+      <span class="chip">English &amp; Afrikaans</span><span class="chip">Learning: Make.com / n8n</span>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's talk.</h2>
+    <div class="contact">
+      <div class="card">
+        <h3>Shade Kruger</h3>
+        <p>Kempton Park, Gauteng, South Africa<br/>
+        <a href="mailto:shadek392@gmail.com">shadek392@gmail.com</a><br/>
+        <a href="tel:+27810233366">081 023 3366</a></p>
+        <p style="margin-top:12px">Open to customer support, appointment setting / sales development, operations and AI-tools roles - remote or Johannesburg / East Rand. Available on short notice.</p>
+      </div>
+      <div class="card">
+        <h3>Quick facts</h3>
+        <p>South African citizen · Code B licence<br/>Languages: English (fluent), Afrikaans (fluent)<br/>Education: National Senior Certificate (Hoërskool Kempton Park, 2020); CAPM - Project Management Institute (2022); NLP &amp; Life Coaching - ActionFactory (2021)<br/>References available on request.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="yr"></span> Shade Kruger · Designed and built with AI-assisted tools at my direction.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
